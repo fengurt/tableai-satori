@@ -1,18 +1,24 @@
-node_modules
+# Development files
+playground/.dev.pid
+playground/.satori-dev.pid
+.satori-dev.pid
+*.pid
+
+# Logs
+/tmp/satori-dev.log
+*.log
+
+# Next.js
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
-.vercel
-.vscode
-.next
-.idea
-.turbo
-dist
-.pnpm-debug.log
-__diff_output__
-.eslintcache
-coverage
-
-playground/public/yoga.wasm
-playground/tsconfig.tsbuildinfo
-
-# Vendor files
-# yoga.wasm
+Thumbs.db
